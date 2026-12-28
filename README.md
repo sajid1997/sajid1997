@@ -33,7 +33,7 @@ I use SQL and data visualization tools to explore datasets, answer business-styl
 - [SQL Date Functions](https://github.com/sajid1997/SQL-Date-Functions-Practice) — Date calculations, formatting, and shipping-duration classification.
 
 ### Python
-- [Python Practice](https://github.com/sajid1997/python-code-) — Command-line temperature conversion practice.
+- [Python Practice](https://github.com/sajid1997/python-code-) — temperature conversion, input validation, reusable functions, and automated unit tests with unittest.
 
 *Dashboard figures above are rounded values transcribed from saved screenshots; verify exact values in the PBIX files before formal use.*
 
