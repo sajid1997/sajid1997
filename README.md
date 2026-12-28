@@ -21,9 +21,9 @@ I use SQL and data visualization tools to explore datasets, answer business-styl
 ## Featured Projects
 
 ### Power BI
-- [Pizza Sales Dashboard](https://github.com/sajid1997/Pizza_sales-BI) — Power BI report file and screenshot.
-- [Bike Sales Dashboard](https://github.com/sajid1997/Bike_Sales) — Power BI report, Excel workbook, and screenshot.
-- [Sales Dashboard Files](https://github.com/sajid1997/sales-Bi-Dashboard-) — Sales and bike-sales report files, Excel workbooks, and screenshots.
+- [Pizza Sales Dashboard](https://github.com/sajid1997/Pizza_sales-BI) — Power BI report and screenshot; the screenshot displays approximately **$817.86K** in total sales.
+- [Bike Retail Sales Dashboard](https://github.com/sajid1997/Bike_Sales) — Power BI report and Excel workbook; the screenshot displays **8.58M** total sales and **1.98** average delivery days.
+- [Sales Dashboard](https://github.com/sajid1997/sales-Bi-Dashboard-) — Power BI report and workbook; the screenshot displays **£9.60M** sales, **£265.96K** profit, and **19K** orders.
 
 ### SQL
 - [SQL Joins and Set Operators](https://github.com/sajid1997/Anti-joins-joins-union-except-intersect-union-all) — INNER/LEFT/RIGHT/FULL joins, anti-join patterns, UNION, UNION ALL, EXCEPT, and INTERSECT.
@@ -33,6 +33,8 @@ I use SQL and data visualization tools to explore datasets, answer business-styl
 
 ### Python
 - [Python Practice](https://github.com/sajid1997/python-code-) — Command-line temperature conversion practice.
+
+*Dashboard figures above are rounded values transcribed from saved screenshots; verify exact values in the PBIX files before formal use.*
 
 ## Education
 
