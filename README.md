@@ -2,14 +2,14 @@
 
 ### Junior Data Analyst | SQL | Power BI | Python
 
-I work with data to explore datasets, write SQL queries, and build interactive dashboards. I am developing my skills in data analysis, reporting, and data visualization.
+I use SQL and data visualization tools to explore datasets, answer business-style questions, and build reports. I am continuously developing my skills through hands-on projects and practice.
 
-- 📍 Based in Pakistan | Open to relocation
-- 💼 Interested in Junior Data Analyst, SQL Developer, and Power BI Developer opportunities
-- 🧰 Tools: SQL Server, T-SQL, Power BI, Python, Pandas, and Matplotlib
-- 📊 Focus areas: SQL querying, data cleaning, analysis, and dashboard development
+- 📍 Pakistan | Open to relocation
+- 🎯 Interested in Junior Data Analyst, SQL Developer, and Power BI Developer roles
+- 🧰 Tools: SQL Server, T-SQL, MySQL, Power BI, Python, Pandas, Matplotlib
+- 📊 Focus: SQL querying, data cleaning, analysis, reporting, and dashboard development
 
-### Technical Skills
+## Technical Skills
 
 | Area | Tools |
 |---|---|
@@ -18,23 +18,30 @@ I work with data to explore datasets, write SQL queries, and build interactive d
 | Data Analysis | Python, Pandas |
 | Reporting | Power BI dashboards, SQL-based reporting |
 
-### Portfolio
+## Featured Projects
 
-Here are selected repositories from my practice and project work:
+### Power BI
+- [Pizza Sales Dashboard](https://github.com/sajid1997/Pizza_sales-BI) — Power BI report file and screenshot.
+- [Bike Sales Dashboard](https://github.com/sajid1997/Bike_Sales) — Power BI report, Excel workbook, and screenshot.
+- [Sales Dashboard Files](https://github.com/sajid1997/sales-Bi-Dashboard-) — Sales and bike-sales report files, Excel workbooks, and screenshots.
 
-- [SQL Joins and Set Operators](https://github.com/sajid1997/Anti-joins-joins-union-except-intersect-union-all) — SQL Server practice with joins, anti-joins, UNION, UNION ALL, EXCEPT, and INTERSECT.
-- [SQL Database Projects](https://github.com/sajid1997/SQL-Database-Projects) — SQL query and database practice.
-- [Power BI](https://github.com/sajid1997/power-Bi) — Power BI project files and supporting materials.
-- [Pizza Sales BI](https://github.com/sajid1997/Pizza_sales-BI) — Pizza sales dashboard project files.
-- [Bike Sales](https://github.com/sajid1997/Bike_Sales) — Bike sales dashboard project files.
-- [Sales BI Dashboard](https://github.com/sajid1997/sales-Bi-Dashboard-) — Sales dashboard project files.
-- [SQL Date Functions Practice](https://github.com/sajid1997/SQL-Date-Functions-Practice) — SQL date and time function exercises.
-- [Data Analysis SQL](https://github.com/sajid1997/Data-Analysis-) — SQL scripts for workforce and department analysis.
+### SQL
+- [SQL Joins and Set Operators](https://github.com/sajid1997/Anti-joins-joins-union-except-intersect-union-all) — INNER/LEFT/RIGHT/FULL joins, anti-join patterns, UNION, UNION ALL, EXCEPT, and INTERSECT.
+- [SQL Database Practice](https://github.com/sajid1997/SQL-Database-Projects) — Filtering, sorting, string functions, CTEs, ranking, and salary analysis.
+- [SQL Data Analysis](https://github.com/sajid1997/Data-Analysis-) — Department hiring, workforce status, email-domain, and salary comparison queries.
+- [SQL Date Functions](https://github.com/sajid1997/SQL-Date-Functions-Practice) — Date calculations, formatting, and shipping-duration classification.
 
-### Connect
+### Python
+- [Python Practice](https://github.com/sajid1997/python-code-) — Command-line temperature conversion practice.
+
+## Education
+
+BS Software Engineering
+
+## Connect
 
 - [LinkedIn](https://www.linkedin.com/in/sajid-karim-aba631269/)
 - [GitHub](https://github.com/sajid1997)
 
 ---
-*I am continuously learning and improving through hands-on SQL, Python, and Power BI practice.*
+*This portfolio is a work in progress. Project descriptions are limited to files and topics currently documented in the repositories.*
