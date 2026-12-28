@@ -24,6 +24,7 @@ I use SQL and data visualization tools to explore datasets, answer business-styl
 - [Pizza Sales Dashboard](https://github.com/sajid1997/Pizza_sales-BI) — Power BI report and screenshot; the screenshot displays approximately **$817.86K** in total sales.
 - [Bike Retail Sales Dashboard](https://github.com/sajid1997/Bike_Sales) — Power BI report and Excel workbook; the screenshot displays **8.58M** total sales and **1.98** average delivery days.
 - [Sales Dashboard](https://github.com/sajid1997/sales-Bi-Dashboard-) — Power BI report and workbook; the screenshot displays **£9.60M** sales, **£265.96K** profit, and **19K** orders.
+- [Power BI Screenshot Gallery](https://github.com/sajid1997/power-Bi) — additional portfolio, e-commerce, opportunity-analysis, and sample-sales dashboard previews.
 
 ### SQL
 - [SQL Joins and Set Operators](https://github.com/sajid1997/Anti-joins-joins-union-except-intersect-union-all) — INNER/LEFT/RIGHT/FULL joins, anti-join patterns, UNION, UNION ALL, EXCEPT, and INTERSECT.
